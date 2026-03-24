@@ -51,10 +51,7 @@ if (demoForm) {
       if (data.success) {
         success.style.display = 'block';
         demoForm.reset();
-        // Redirect after 2s
-        setTimeout(() => {
-          window.location.href = 'https://www.sistemacambios.cl/contactoventas';
-        }, 2000);
+        success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } else {
         throw new Error(data.message || 'Error desconocido');
       }
