@@ -243,7 +243,6 @@
             src="pantalla_precios.jpg"
             alt="Pantalla de precios en tiempo real de NewMoney mostrando cotizaciones de Peso Argentino, Real Brasil, Dólar, Euros, Corona Sueca y Peso Boliviano con flags de cada país"
             loading="lazy"
-            width="600"
           />
         </div>
         <div class="precio-caption">
@@ -379,20 +378,117 @@
   <!-- ── CONTACTO / CTA ── -->
   <section id="contacto" aria-labelledby="contacto-title">
     <div class="container">
-      <div class="cta-section">
-        <div class="section__label">¿Listo para comenzar?</div>
-        <h2 id="contacto-title">Agenda tu demo en 30 minutos</h2>
-        <p>Te mostramos Caja, DTE y Reportes en una sesión sin compromisos.<br>Más de 50 casas de cambio ya confían en NewMoney.</p>
-        <div class="cta-buttons">
-          <a class="btn btn--primary" href="/cdn-cgi/l/email-protection#4432212a302537042a2133292b2a213d6a2728">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span class="__cf_email__" data-cfemail="790f1c170d180a39171c0e1416171c00571a15">[email&#160;protected]</span>
-          </a>
-          <a class="btn btn--outline-white" href="https://wa.me/56945812318?text=Hola%20NewMoney%2C%20quiero%20una%20demo" target="_blank" rel="noopener">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.524 5.847L.057 23.49a.5.5 0 00.604.625l5.808-1.524A11.953 11.953 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.89 0-3.668-.523-5.183-1.437l-.371-.22-3.844 1.008 1.025-3.74-.241-.382A9.96 9.96 0 012 12C2 6.478 6.478 2 12 2s10 4.478 10 10-4.478 10-10 10z"/></svg>
-            WhatsApp +56 9 4581 2318
-          </a>
+      <div class="section__label">Solicitar demo</div>
+      <h2 class="section__title" id="contacto-title">Agenda tu demo</h2>
+      <p class="section__sub">Déjanos tu información y con gusto te haremos llegar las credenciales.</p>
+
+      <div class="demo-grid">
+
+        <!-- FORMULARIO -->
+        <div class="demo-form">
+          <form
+            id="demoForm"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            novalidate
+          >
+            <!-- Web3Forms keys -->
+            <input type="hidden" name="access_key" value="79994e4b-db8d-41c3-87ad-cfee0f9d490d" />
+            <input type="hidden" name="subject" value="Nueva solicitud de demo — NewMoney" />
+            <input type="hidden" name="from_name" value="Sitio Web NewMoney" />
+            <input type="hidden" name="redirect" value="https://www.sistemacambios.cl/contactoventas" />
+            <!-- Honeypot antispam -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-nombre">Nombre *</label>
+                <input type="text" id="f-nombre" name="nombre" placeholder="Juan Pérez" required />
+              </div>
+              <div class="form-group">
+                <label for="f-empresa">Empresa / Casa de cambio *</label>
+                <input type="text" id="f-empresa" name="empresa" placeholder="Cambios El Centro" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-email">Correo electrónico *</label>
+                <input type="email" id="f-email" name="email" placeholder="correo@empresa.cl" required />
+              </div>
+              <div class="form-group">
+                <label for="f-telefono">Teléfono / WhatsApp</label>
+                <input type="tel" id="f-telefono" name="telefono" placeholder="+56 9 XXXX XXXX" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-sucursales">N° de sucursales</label>
+              <select id="f-sucursales" name="sucursales">
+                <option value="" disabled selected>Selecciona...</option>
+                <option value="1">1 sucursal</option>
+                <option value="2-3">2 – 3 sucursales</option>
+                <option value="4+">4 o más</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="f-mensaje">¿Algo que quieras contarnos?</label>
+              <textarea id="f-mensaje" name="mensaje" placeholder="Cuéntanos brevemente tu operación actual..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary form-submit" id="submitBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Enviar solicitud
+            </button>
+
+            <div class="form-msg form-msg--success" id="formSuccess">
+              ✅ ¡Recibido! Te contactaremos a la brevedad.
+            </div>
+            <div class="form-msg form-msg--error" id="formError">
+              ❌ Hubo un error. Inténtalo de nuevo o escríbenos por WhatsApp.
+            </div>
+          </form>
         </div>
+
+        <!-- INFO LATERAL -->
+        <div class="demo-info">
+          <div class="demo-info__item">
+            <div class="demo-info__icon">⚡</div>
+            <div class="demo-info__text">
+              <h4>Respuesta rápida</h4>
+              <p>Te contactamos en menos de 24 horas hábiles con acceso de prueba y agenda de demo.</p>
+            </div>
+          </div>
+          <hr class="demo-divider" />
+          <div class="demo-info__item">
+            <div class="demo-info__icon">🧾</div>
+            <div class="demo-info__text">
+              <h4>Lo que recibirás</h4>
+              <p>Credenciales de acceso al sistema, guía de inicio y una sesión de demostración con nuestro equipo.</p>
+            </div>
+          </div>
+          <hr class="demo-divider" />
+          <div class="demo-info__item">
+            <div class="demo-info__icon">💬</div>
+            <div class="demo-info__text">
+              <h4>Prefiere contacto directo</h4>
+              <p>
+                <a href="mailto:ventas@newmoney.cl">ventas@newmoney.cl</a><br />
+                <a href="https://wa.me/56945812318?text=Hola%20NewMoney%2C%20quiero%20una%20demo" target="_blank" rel="noopener">WhatsApp +56 9 4581 2318</a>
+              </p>
+            </div>
+          </div>
+          <hr class="demo-divider" />
+          <div class="demo-info__item">
+            <div class="demo-info__icon">🛟</div>
+            <div class="demo-info__text">
+              <h4>Soporte 7/24*</h4>
+              <p>Disponible todos los días para que tu operación nunca se detenga.<br><em style="font-size:11px;color:var(--text-muted)">* Plan soporte extendido, costo adicional.</em></p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
