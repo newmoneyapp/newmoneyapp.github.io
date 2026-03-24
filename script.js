@@ -49,9 +49,8 @@ if (demoForm) {
       const data = await res.json();
 
       if (data.success) {
-        success.style.display = 'block';
         demoForm.reset();
-        success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        success.style.display = 'block';
       } else {
         throw new Error(data.message || 'Error desconocido');
       }

@@ -477,7 +477,7 @@ section { padding: 80px 0; position: relative; z-index: 1; }
   border: 1px solid var(--border-strong);
   box-shadow: 0 0 40px rgba(13, 117, 255, 0.15);
   position: relative;
-  width: 380px;
+  width: 300px;
   max-width: 100%;
   transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.4s ease,
@@ -486,7 +486,7 @@ section { padding: 80px 0; position: relative; z-index: 1; }
 }
 
 .precio-showcase:hover {
-  width: 100%;
+  width: 600px;
   box-shadow: 0 0 80px rgba(13, 117, 255, 0.28);
   border-color: var(--blue-1);
   cursor: zoom-out;
@@ -929,8 +929,10 @@ details.faq > p {
 
 .form-msg--success {
   background: rgba(0, 229, 160, 0.1);
-  border: 1px solid rgba(0, 229, 160, 0.3);
+  border: 1px solid rgba(0, 229, 160, 0.35);
   color: #00e5a0;
+  font-size: 15px;
+  padding: 18px 20px;
 }
 
 .form-msg--error {
